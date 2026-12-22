@@ -1,6 +1,6 @@
 cask "kea" do
-  version "0.5.9"
-  sha256 "f2560d3ba00d13309f140e41cf585159863ec5ccf503c281c131639a924bb071"
+  version "0.5.10"
+  sha256 "b6eb28a1e9d2d01d62c010d174ecdde099d22600a6d2e40c6c6d968ffed54050"
 
   url "https://github.com/mokbhai/KEA/releases/download/v#{version}/KEA_#{version}_aarch64.dmg"
   name "KEA"
